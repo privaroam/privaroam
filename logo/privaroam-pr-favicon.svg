@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32" role="img" aria-labelledby="t">
+<title id="t">PrivaRoam</title>
+<rect width="32" height="32" rx="7" fill="#F1F4F2"/>
+<path fill="#10272F" d="M7 27V5H18A7 7 0 0 1 18 19H14V15H18A3 3 0 0 0 18 9H11V27Z"/><path fill="#FF5A1F" d="M15 21H20L25 27H20Z"/>
+</svg>
